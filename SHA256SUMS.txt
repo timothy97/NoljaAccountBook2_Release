@@ -1,1 +1,1 @@
-0a5bbc79b717b196ecfa00c60845355473a6ef104bcfb6d849c4edcf8d523ad8  NoljaAccountBook2026_Installer.v1.6.0.exe
+be7d58e2549063f8ea3789c5e9d8ec24bfea4a34e96c5dc88769f550b5e5e641  NoljaAccountBook2026_Installer.v1.7.0.exe
